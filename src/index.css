@@ -1,0 +1,13 @@
+:root {
+  --primary-color: #5f5af0;
+  --secondary-color: #a78bfa;
+  --accent: #f87171;
+  --bg: #f9f9ff;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
